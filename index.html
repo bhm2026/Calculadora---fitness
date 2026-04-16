@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora Fitness</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <h1>🔥 Descubra seu IMC e seu deficit calórico</h1>
+
+  <input id="peso" type="number" step="0.1" min="0" max="300" placeholder="Peso (kg)" oninput="validateNumber(this)">
+  <input id="altura" type="number" step="0.01" min="0" max="3" placeholder="Altura (m ou cm)" oninput="validateNumber(this)">
+  <input id="idade" type="number" step="1" min="0" max="150" placeholder="Idade" oninput="validateNumber(this)">
+
+  <select id="sexo">
+    <option value="masculino">Masculino</option>
+    <option value="feminino">Feminino</option>
+  </select>
+
+  <select id="atividade">
+    <option value="1.2">Sedentário</option>
+    <option value="1.375">Leve</option>
+    <option value="1.55">Moderado</option>
+    <option value="1.725">Intenso</option>
+  </select>
+
+  <select id="objetivo">
+    <option value="manter">Manter</option>
+    <option value="emagrecer">Emagrecer</option>
+    <option value="ganhar">Ganhar massa</option>
+  </select>
+
+  <select id="atividadeFisica">
+    <option value="nenhum">Sem atividade</option>
+    <option value="corrida">Corrida</option>
+    <option value="musculacao">Musculação</option>
+    <option value="caminhada">Caminhada</option>
+  </select>
+
+  <button onclick="calcular()">Calcular</button>
+  <button onclick="limpar()">Limpar</button>
+
+  <div id="resultado"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
